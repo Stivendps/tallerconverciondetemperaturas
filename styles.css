@@ -1,0 +1,48 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background: #001317;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.contenedor{
+    width: 650px;
+    background: #0a2c34;
+    border: 2px solid #29d6ff;
+    border-radius: 12px;
+    padding: 45px;
+    text-align: center;
+    box-shadow: 0px 0px 20px rgba(0,255,255,.08);
+}
+
+h1{
+    color: white;
+    font-size: 45px;
+    margin-bottom: 45px;
+    border-bottom: 2px solid #29d6ff;
+    padding-bottom: 15px;
+}
+
+#contador{
+    font-size: 90px;
+    color: #ffffff;
+    font-weight: bold;
+    margin-bottom: 45px;
+    transition: .25s;
+}
+
+#alumno{
+    color: white;
+    padding: 15px 25px;
+    font-size: 15px;
+    border-radius: 8 px;
+    transition: .3s;
+}
